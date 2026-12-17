@@ -1,0 +1,91 @@
+{
+ "FishPassageFeatureTypeCode": {
+  "1": "Culvert",
+  "2": "Non-Culvert Xing",
+  "3": "Dam",
+  "4": "Other",
+  "5": "Natural"
+ },
+ "FishUseCode": {
+  "0": "Missing",
+  "10": "Yes",
+  "20": "No",
+  "99": "Unknown"
+ },
+ "FishUseCriteriaCode": {
+  "10": "Other",
+  "11": "Biological",
+  "12": "Physical",
+  "13": "Mapped"
+ },
+ "FishPassageBarrierStatusCode": {
+  "0": "NA",
+  "10": "Yes",
+  "20": "No",
+  "99": "Unknown"
+ },
+ "FishPassageBarrierReasonCode": {
+  "0": "N/A",
+  "10": "WS Drop",
+  "11": "Slope",
+  "20": "Velocity",
+  "21": "Depth",
+  "30": "Tidegate",
+  "31": "Other",
+  "32": "Debris",
+  "33": "Undersized",
+  "34": "Failed",
+  "40": "Level B Required",
+  "41": "Insufficient Data",
+  "42": "Tidal Influence",
+  "43": "Control Inaccessible",
+  "44": "Grade Break",
+  "45": "Engineer Review Required",
+  "46": "Streambed Material",
+  "51": "Unspecified",
+  "12": "Rack"
+ },
+ "PercentFishPassableCode": {
+  "0": "N/A",
+  "10": "0",
+  "20": "33",
+  "30": "67",
+  "40": "100",
+  "99": "Unknown"
+ },
+ "SignificantReachCode": {
+  "0": "NA",
+  "10": "Yes",
+  "20": "No",
+  "99": "Unknown"
+ },
+ "OwnerTypeCode": {
+  "1": "City",
+  "2": "County",
+  "3": "Federal",
+  "4": "Private",
+  "5": "State",
+  "6": "Tribal",
+  "7": "Other",
+  "8": "Port",
+  "9": "Drainage District",
+  "10": "Diking District",
+  "11": "Irrigation District",
+  "12": "Unknown"
+ },
+ "BarrierCorrectionTypeCode": {
+  "9": "Tidegate removed",
+  "1": "Culvert removed crossing abandoned",
+  "2": "Culvert replaced with bridge",
+  "3": "Culvert replaced with culvert",
+  "4": "Culvert retrofitted with fishway",
+  "5": "Dam removal",
+  "6": "Dam retrofitted with fishway",
+  "7": "Fishway rebuild",
+  "8": "Other"
+ },
+ "CaseAreaFlag": {
+  "1": "Yes",
+  "0": "No"
+ }
+}

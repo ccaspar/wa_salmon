@@ -1,0 +1,427 @@
+stock_id,wria,weight,method,score,place,matched_on,stock_name,species
+1008,1,1.0,wria_name,100.0,north fork nooksack including middle fork nooksack,nooksack,North Fork Nooksack Chinook (including Middle Fork Nooksack River),Chinook
+1010,26,1.0,stream,100.0,tilton,east fork tilton; north fork tilton; tilton; west fork tilton,Tilton Spring Chinook,Chinook
+1016,1,1.0,stream,100.0,south fork nooksack,south fork nooksack,South Fork Nooksack Chinook,Chinook
+1032,3,0.5754020276586027,stream,100.0,upper skagit,north fork skagit; skagit; south fork skagit,Upper Skagit Chinook,Chinook
+1032,4,0.4245979723413973,stream,100.0,upper skagit,north fork skagit; skagit; south fork skagit,Upper Skagit Chinook,Chinook
+1040,3,0.5754020276586027,stream,100.0,lower skagit,north fork skagit; skagit; south fork skagit,Lower Skagit Chinook,Chinook
+1040,4,0.4245979723413973,stream,100.0,lower skagit,north fork skagit; skagit; south fork skagit,Lower Skagit Chinook,Chinook
+1048,4,1.0,stream,100.0,lower sauk,north fork sauk; sauk; south fork sauk,Lower Sauk Chinook,Chinook
+1056,4,1.0,stream,100.0,upper sauk,north fork sauk; sauk; south fork sauk,Upper Sauk Chinook,Chinook
+1064,4,1.0,stream,100.0,suiattle,suiattle,Suiattle Chinook,Chinook
+1072,4,1.0,stream,100.0,upper cascade,cascade; north fork cascade; south fork cascade,Upper Cascade Chinook,Chinook
+1073,,,ambiguous,,upper gorge columbia,"17 WRIAs: 31, 25, 28, 36, 29, 40, 50, 30",Upper Gorge (Columbia) Late Fall (Bright) Chinook,Chinook
+1073|Little White Salmon River (Drano) Late Fall (Bright) Chinook,,,ambiguous,,upper gorge columbia,"17 WRIAs: 31, 25, 28, 36, 29, 40, 50, 30",Upper Gorge (Columbia) Late Fall (Bright) Chinook,Chinook
+1073|Wind River Late Fall (Bright) Chinook,,,ambiguous,,upper gorge columbia,"17 WRIAs: 31, 25, 28, 36, 29, 40, 50, 30",Upper Gorge (Columbia) Late Fall (Bright) Chinook,Chinook
+1081,5,1.0,stream,100.0,north fork stillaguamish,north fork stillaguamish,North Fork Stillaguamish Chinook,Chinook
+1083,5,1.0,stream,100.0,south fork stillaguamish,south fork stillaguamish,South Fork Stillaguamish Chinook,Chinook
+1106,7,1.0,stream,100.0,skykomish,north fork skykomish; skykomish; south fork skykomish,Skykomish Chinook,Chinook
+1108,7,1.0,stream,100.0,snoqualmie,snoqualmie,Snoqualmie Chinook,Chinook
+1113,26,1.0,wria_name,100.0,upper cowlitz cispus,cowlitz,Upper Cowlitz and Cispus Spring Chinook,Chinook
+1113|Lower Cowlitz River Spring Chinook,26,1.0,wria_name,100.0,upper cowlitz cispus,cowlitz,Upper Cowlitz and Cispus Spring Chinook,Chinook
+1128,8,1.0,stream,100.0,sammamish,sammamish,Sammamish Chinook,Chinook
+1144,,,ambiguous,,cedar,"5 WRIAs: 27, 8, 23, 24, 26",Cedar Chinook,Chinook
+1160,9,1.0,wria_name,92.85714285714286,green duwamish,duwamish-green,Green River (Duwamish) Chinook,Chinook
+1176,10,1.0,stream,100.0,puyallup,north puyallup; puyallup; south puyallup,Puyallup Chinook,Chinook
+1184,,,ambiguous,,white,"4 WRIAs: 10, 45, 30, 4",White River Chinook,Chinook
+1200,11,1.0,stream,100.0,nisqually,nisqually,Nisqually Chinook,Chinook
+1208,16,1.0,stream,100.0,skokomish,north fork skokomish; skokomish; south fork skokomish,Skokomish Chinook,Chinook
+1236,,,unmatched,,mid hood canal,,Mid Hood Canal Chinook,Chinook
+1236|Dosewallips Chinook,,,unmatched,,mid hood canal,,Mid Hood Canal Chinook,Chinook
+1236|Duckabush Chinook,,,unmatched,,mid hood canal,,Mid Hood Canal Chinook,Chinook
+1236|Hamma Hamma Chinook,,,unmatched,,mid hood canal,,Mid Hood Canal Chinook,Chinook
+1240,18,1.0,stream,100.0,dungeness,dungeness,Dungeness Chinook,Chinook
+1248,18,1.0,stream,100.0,elwha,elwha,Elwha Chinook,Chinook
+1256,19,1.0,stream,100.0,hoko,hoko,Hoko Fall Chinook,Chinook
+1288,20,1.0,stream,100.0,sol duc,north fork sol duc; sol duc; south fork sol duc,Sol Duc Summer Chinook,Chinook
+1291,20,1.0,stream,100.0,sol duc,north fork sol duc; sol duc; south fork sol duc,Sol Duc Fall Chinook,Chinook
+1304,20,1.0,stream,100.0,quillayute-bogachiel,bogachiel; quillayute,Quillayute-Bogachiel Summer Chinook,Chinook
+1307,20,1.0,stream,100.0,quillayute-bogachiel,bogachiel; quillayute,Quillayute-Bogachiel Fall Chinook,Chinook
+1312,20,1.0,stream,100.0,dickey,dickey; east fork dickey; middle fork dickey; west fork dickey,Dickey Fall Chinook,Chinook
+1328,20,1.0,stream,100.0,calawah,calawah; north fork calawah; south fork calawah,Calawah Summer Chinook,Chinook
+1331,20,1.0,stream,100.0,calawah,calawah; north fork calawah; south fork calawah,Calawah Fall Chinook,Chinook
+1344,20,1.0,stream,100.0,hoh -,hoh; south fork hoh,Hoh Spring-Summer Chinook,Chinook
+1349,20,1.0,stream,100.0,hoh,hoh; south fork hoh,Hoh Fall Chinook,Chinook
+1360,21,1.0,stream,100.0,queets -,queets,Queets Spring-Summer Chinook,Chinook
+1365,21,1.0,stream,100.0,queets,queets,Queets Fall Chinook,Chinook
+1376,,,ambiguous,,clearwater -,"5 WRIAs: 21, 10, 27, 1, 24",Clearwater Spring-Summer Chinook,Chinook
+1381,,,ambiguous,,clearwater,"5 WRIAs: 21, 10, 27, 1, 24",Clearwater Fall Chinook,Chinook
+1392,21,1.0,stream,100.0,quinault -,north fork quinault; quinault,Quinault Spring-Summer Chinook,Chinook
+1397,21,1.0,stream,100.0,quinault,north fork quinault; quinault,Quinault Fall Chinook,Chinook
+1400,21,1.0,stream,100.0,cook,cook,Cook Creek Fall Chinook,Chinook
+1404,,,ambiguous,,bear,"15 WRIAs: 20, 8, 7, 9, 3, 26, 19, 5",Bear River Fall Chinook,Chinook
+1406,24,1.0,stream,100.0,nemah,middle nemah; north nemah; south nemah,Nemah Fall Chinook,Chinook
+1407,24,1.0,stream,100.0,palix,north fork palix; south fork palix,Palix Fall Chinook,Chinook
+1408,22,1.0,stream,100.0,humptulips,east fork humptulips; humptulips; west fork humptulips,Humptulips Fall Chinook,Chinook
+1416,22,1.0,stream,100.0,hoquiam,east fork hoquiam; hoquiam; middle fork hoquiam; west fork hoquiam,Hoquiam Fall Chinook,Chinook
+1432,22,0.39785144188799754,stream,100.0,chehalis,chehalis; east fork chehalis; south fork chehalis; west fork chehalis,Chehalis Spring Chinook,Chinook
+1432,23,0.6021485581120024,stream,100.0,chehalis,chehalis; east fork chehalis; south fork chehalis; west fork chehalis,Chehalis Spring Chinook,Chinook
+1435,22,0.39785144188799754,stream,100.0,chehalis,chehalis; east fork chehalis; south fork chehalis; west fork chehalis,Chehalis Fall Chinook,Chinook
+1435,23,0.6021485581120024,stream,100.0,chehalis,chehalis; east fork chehalis; south fork chehalis; west fork chehalis,Chehalis Fall Chinook,Chinook
+1440,22,1.0,stream,100.0,wishkah,east fork wishkah; west fork wishkah; wishkah,Wishkah Fall Chinook,Chinook
+1448,22,1.0,stream,100.0,wynoochee,wynoochee,Wynoochee Fall Chinook,Chinook
+1464,22,1.0,stream,100.0,satsop,east fork satsop; middle fork satsop; satsop; west fork satsop,Satsop Summer Chinook,Chinook
+1469,22,1.0,stream,100.0,satsop,east fork satsop; middle fork satsop; satsop; west fork satsop,Satsop Fall Chinook,Chinook
+1480,24,1.0,stream,100.0,north -smith,north; smith,North River-Smith Creek Fall Chinook,Chinook
+1484,24,1.0,stream,100.0,willapa,south fork willapa; willapa,Willapa Fall Chinook,Chinook
+1486,24,1.0,stream,100.0,naselle,naselle; north naselle; south naselle,Naselle Fall Chinook,Chinook
+1496,25,1.0,stream,100.0,grays-,east fork grays; grays; south fork grays; west fork grays,Grays-Chinook Fall (Tule) Chinook,Chinook
+1508,25,1.0,stream,100.0,elochoman-skamokawa,east fork elochoman; elochoman; skamokawa; west fork elochoman; west fork skamokawa,Elochoman-Skamokawa Fall (Tule) Chinook,Chinook
+1508|Elochoman River Fall (Tule) Chinook,25,1.0,stream,100.0,elochoman-skamokawa,east fork elochoman; elochoman; skamokawa; west fork elochoman; west fork skamokawa,Elochoman-Skamokawa Fall (Tule) Chinook,Chinook
+1508|Skamokawa Creek Fall (Tule) Chinook,25,1.0,stream,100.0,elochoman-skamokawa,east fork elochoman; elochoman; skamokawa; west fork elochoman; west fork skamokawa,Elochoman-Skamokawa Fall (Tule) Chinook,Chinook
+1525,25,1.0,stream,100.0,mill-abernathy-germany,germany; mill; south fork mill,Mill-Abernathy-Germany Creeks Fall (Tule) Chinook,Chinook
+1525|Abernathy Creek Fall (Tule) Chinook,25,1.0,stream,100.0,mill-abernathy-germany,germany; mill; south fork mill,Mill-Abernathy-Germany Creeks Fall (Tule) Chinook,Chinook
+1525|Germany Creek Fall (Tule) Chinook,25,1.0,stream,100.0,mill-abernathy-germany,germany; mill; south fork mill,Mill-Abernathy-Germany Creeks Fall (Tule) Chinook,Chinook
+1525|Mill Creek Fall (Tule) Chinook,25,1.0,stream,100.0,mill-abernathy-germany,germany; mill; south fork mill,Mill-Abernathy-Germany Creeks Fall (Tule) Chinook,Chinook
+1557,26,1.0,stream,100.0,lower cowlitz,cowlitz,Lower Cowlitz Fall (Tule) Chinook,Chinook
+1558,26,1.0,stream,100.0,upper cowlitz,cowlitz,Upper Cowlitz Fall (Tule) Chinook,Chinook
+1558|Tilton River Fall (Tule) Chinook,26,1.0,stream,100.0,upper cowlitz,cowlitz,Upper Cowlitz Fall (Tule) Chinook,Chinook
+1558|Upper Cowlitz and Cispus Rivers Fall (Tule) Chinook,26,1.0,stream,100.0,upper cowlitz,cowlitz,Upper Cowlitz Fall (Tule) Chinook,Chinook
+1560,26,1.0,stream,100.0,coweeman,coweeman,Coweeman Fall (Tule) Chinook,Chinook
+1577,26,1.0,stream,100.0,toutle,north fork toutle; south fork toutle; toutle,Toutle Fall (Tule) Chinook,Chinook
+1577|Green River (NF Toutle) Fall (Tule) Chinook,26,1.0,stream,100.0,toutle,north fork toutle; south fork toutle; toutle,Toutle Fall (Tule) Chinook,Chinook
+1577|South Fork Toutle River Fall (Tule) Chinook,26,1.0,stream,100.0,toutle,north fork toutle; south fork toutle; toutle,Toutle Fall (Tule) Chinook,Chinook
+1592,27,1.0,stream,100.0,kalama,kalama; north fork kalama,Kalama Spring Chinook,Chinook
+1595,27,1.0,stream,100.0,kalama,kalama; north fork kalama,Kalama Fall (Tule) Chinook,Chinook
+1600,27,1.0,wria_name,100.0,north fork lewis,lewis,North Fork Lewis Spring Chinook,Chinook
+1610,27,1.0,stream,100.0,lewis,east fork lewis; lewis,Lewis River Fall (Tule) Chinook,Chinook
+1610|Cedar Creek (NF Lewis) Fall (Tule) Chinook,27,1.0,stream,100.0,lewis,east fork lewis; lewis,Lewis River Fall (Tule) Chinook,Chinook
+1610|East Fork Lewis River Fall (Tule) Chinook,27,1.0,stream,100.0,lewis,east fork lewis; lewis,Lewis River Fall (Tule) Chinook,Chinook
+1610|North Fork Lewis River Fall (Tule) Chinook,27,1.0,stream,100.0,lewis,east fork lewis; lewis,Lewis River Fall (Tule) Chinook,Chinook
+1620,27,1.0,stream,100.0,lewis,east fork lewis; lewis,Lewis River Late Fall (Bright) Chinook,Chinook
+1624,28,1.0,stream,100.0,washougal,washougal; west fork washougal,Washougal Fall (Tule) Chinook,Chinook
+1628,,,ambiguous,,lower gorge columbia,"17 WRIAs: 31, 25, 28, 36, 29, 40, 50, 30",Lower Gorge (Columbia) Late Fall (Bright) Chinook,Chinook
+1628|Hamilton Creek Late Fall (Bright) Chinook,,,ambiguous,,lower gorge columbia,"17 WRIAs: 31, 25, 28, 36, 29, 40, 50, 30",Lower Gorge (Columbia) Late Fall (Bright) Chinook,Chinook
+1628|Ives Area Late Fall (Bright) Chinook,,,ambiguous,,lower gorge columbia,"17 WRIAs: 31, 25, 28, 36, 29, 40, 50, 30",Lower Gorge (Columbia) Late Fall (Bright) Chinook,Chinook
+1634,,,ambiguous,,upper gorge columbia,"17 WRIAs: 31, 25, 28, 36, 29, 40, 50, 30",Upper Gorge (Columbia) Fall (Tule) Chinook,Chinook
+1634|Little White Salmon River (Drano) Fall (Tule) Chinook,,,ambiguous,,upper gorge columbia,"17 WRIAs: 31, 25, 28, 36, 29, 40, 50, 30",Upper Gorge (Columbia) Fall (Tule) Chinook,Chinook
+1634|Wind River Fall (Tule) Chinook,,,ambiguous,,upper gorge columbia,"17 WRIAs: 31, 25, 28, 36, 29, 40, 50, 30",Upper Gorge (Columbia) Fall (Tule) Chinook,Chinook
+1656,,,unmatched,,big white salmon,,Big White Salmon River Fall (Tule) Chinook,Chinook
+1658,,,unmatched,,big white salmon,,Big White Salmon River Spring Chinook,Chinook
+1664,,,unmatched,,big white salmon,,Big White Salmon River Late Fall (Bright) Chinook,Chinook
+1672,30,1.0,stream,100.0,klickitat,klickitat; west fork klickitat,Klickitat Spring Chinook,Chinook
+1680,30,1.0,stream,100.0,klickitat,klickitat; west fork klickitat,Klickitat Fall (Tule) Chinook,Chinook
+1688,30,1.0,stream,100.0,klickitat,klickitat; west fork klickitat,Klickitat Late Fall (Bright) Chinook,Chinook
+1696,35,1.0,stream,100.0,snake,snake,Snake Fall Chinook,Chinook
+1704,35,1.0,stream,100.0,tucannon,tucannon,Tucannon Spring Chinook,Chinook
+1712,35,1.0,stream,100.0,asotin,asotin; north fork asotin; south fork asotin,Asotin Creek Spring Chinook,Chinook
+1720,,,unmatched,,hanford reach,,Hanford Reach Fall Chinook,Chinook
+1728,37,0.6522621821525834,stream,100.0,yakima,yakima,Yakima River Bright Fall Chinook,Chinook
+1728,39,0.3477378178474167,stream,100.0,yakima,yakima,Yakima River Bright Fall Chinook,Chinook
+1747,37,0.6522621821525834,stream,100.0,upper yakima,yakima,Upper Yakima River Spring Chinook,Chinook
+1747,39,0.3477378178474167,stream,100.0,upper yakima,yakima,Upper Yakima River Spring Chinook,Chinook
+1752,38,1.0,stream,100.0,naches,naches,Naches Spring Chinook,Chinook
+1760,38,1.0,stream,100.0,american,american,American River Spring Chinook,Chinook
+1768,45,1.0,stream,100.0,wenatchee,wenatchee,Wenatchee Summer Chinook,Chinook
+1770,45,1.0,stream,100.0,wenatchee,wenatchee,Wenatchee Spring Chinook,Chinook
+1808,46,1.0,stream,100.0,entiat,entiat,Entiat Spring Chinook,Chinook
+1816,47,1.0,wria_name,100.0,lake chelan,chelan,Lake Chelan Summer Chinook,Chinook
+1824,48,1.0,stream,100.0,methow,methow,Methow Spring Chinook,Chinook
+1832,48,1.0,stream,100.0,methow,methow,Methow Summer Chinook,Chinook
+1864,49,1.0,stream,100.0,okanogan,okanogan,Okanogan Summer Chinook,Chinook
+2034,1,1.0,stream,100.0,nooksack,middle fork nooksack; nooksack; north fork nooksack; south fork nooksack,Nooksack Fall Chum,Chum
+2044,3,1.0,stream,100.0,samish-independents,samish,Samish-Independents Fall Chum,Chum
+2055,3,0.48843331480956903,stream,100.0,skagit,north fork skagit; skagit; south fork skagit,Mainstem Skagit Fall Chum,Chum
+2055,4,0.511566685190431,stream,100.0,skagit,north fork skagit; skagit; south fork skagit,Mainstem Skagit Fall Chum,Chum
+2110,7,1.0,stream,100.0,skykomish,north fork skykomish; skykomish; south fork skykomish,Skykomish Fall Chum,Chum
+2132,7,1.0,stream,100.0,wallace,north fork wallace; wallace,Wallace Fall Chum,Chum
+2165,10,1.0,stream,100.0,hylebos,hylebos; west hylebos,Hylebos Creek Fall Chum,Chum
+2176,10,1.0,stream,100.0,fennel,fennel,Fennel Creek Fall Chum,Chum
+2181,12,1.0,stream,100.0,chambers,chambers,Chambers Creek Summer Chum,Chum
+2185,12,1.0,stream,100.0,chambers,chambers,Chambers Creek Winter Chum,Chum
+2187,10,1.0,stream,100.0,puyallup-carbon,carbon; north puyallup; puyallup; south puyallup,Puyallup-Carbon Fall Chum,Chum
+2189,11,1.0,stream,100.0,nisqually,nisqually,Nisqually Winter Chum,Chum
+2193,,,unmatched,,henderson inlet,,Henderson Inlet Fall Chum,Chum
+2195,,,unmatched,,eld inlet,,Eld Inlet Fall Chum,Chum
+2203,,,unmatched,,totten inlet,,Totten Inlet Fall Chum,Chum
+2207,,,unmatched,,skookum inlet,,Skookum Inlet Fall Chum,Chum
+2211,14,1.0,stream,100.0,upper skookum,skookum,Upper Skookum Creek Fall Chum,Chum
+2215,,,unmatched,,hammersley inlet,,Hammersley Inlet Summer Chum,Chum
+2219,14,1.0,stream,100.0,johns-mill,johns; mill; north fork johns; south fork johns,Johns-Mill Creeks Fall Chum,Chum
+2223,14,1.0,stream,100.0,goldsborough-shelton,goldsborough; shelton,Goldsborough-Shelton Creeks Fall Chum,Chum
+2227,,,unmatched,,case inlet,,Case Inlet Summer Chum,Chum
+2229,,,unmatched,,case inlet,,Case Inlet Fall Chum,Chum
+2235,,,unmatched,,carr inlet,,Carr Inlet Fall Chum,Chum
+2239,,,unmatched,,gig harbor-ollala,,Gig Harbor-Ollala Creek Fall Chum,Chum
+2243,15,1.0,stream,100.0,blackjack,blackjack,Blackjack Creek Summer Chum,Chum
+2247,,,unmatched,,sinclair inlet,,Sinclair Inlet Fall Chum,Chum
+2251,,,unmatched,,dyes inlet-liberty bay,,Dyes Inlet-Liberty Bay Fall Chum,Chum
+2300,,,unmatched,,hood canal,,Hood Canal Summer Chum,Chum
+2300|Anderson Creek Summer Chum,,,unmatched,,hood canal,,Hood Canal Summer Chum,Chum
+2300|Big Beef Creek Summer Chum,,,unmatched,,hood canal,,Hood Canal Summer Chum,Chum
+2300|Big-Little Quilcene Summer Chum,,,unmatched,,hood canal,,Hood Canal Summer Chum,Chum
+2300|Dewatto Summer Chum,,,unmatched,,hood canal,,Hood Canal Summer Chum,Chum
+2300|Dosewallips Summer Chum,,,unmatched,,hood canal,,Hood Canal Summer Chum,Chum
+2300|Duckabush Summer Chum,,,unmatched,,hood canal,,Hood Canal Summer Chum,Chum
+2300|Finch Creek Summer Chum,,,unmatched,,hood canal,,Hood Canal Summer Chum,Chum
+2300|Hamma Hamma Summer Chum,,,unmatched,,hood canal,,Hood Canal Summer Chum,Chum
+2300|Lilliwaup Creek Summer Chum,,,unmatched,,hood canal,,Hood Canal Summer Chum,Chum
+2300|Skokomish Summer Chum,,,unmatched,,hood canal,,Hood Canal Summer Chum,Chum
+2300|Tahuya Summer Chum,,,unmatched,,hood canal,,Hood Canal Summer Chum,Chum
+2300|Union Summer Chum,,,unmatched,,hood canal,,Hood Canal Summer Chum,Chum
+2309,,,unmatched,,northeast hood canal,,Northeast Hood Canal Fall Chum,Chum
+2319,15,1.0,stream,100.0,dewatto,dewatto,Dewatto Fall Chum,Chum
+2357,,,unmatched,,southeast hood canal,,Southeast Hood Canal Fall Chum,Chum
+2399,16,1.0,stream,100.0,upper skokomish,north fork skokomish; skokomish; south fork skokomish,Upper Skokomish Late Fall Chum,Chum
+2423,,,unmatched,,west hood canal,,West Hood Canal Fall Chum,Chum
+2440,16,1.0,stream,100.0,hamma hamma,hamma hamma,Hamma Hamma Late Fall Chum,Chum
+2451,16,1.0,stream,100.0,duckabush,duckabush,Duckabush Late Fall Chum,Chum
+2484,16,1.0,stream,100.0,dosewallips,dosewallips,Dosewallips Late Fall Chum,Chum
+2495,,,unmatched,,quilcene,,Quilcene Late Fall Chum,Chum
+2500,,,unmatched,,strait of juan de fuca,,Strait of Juan de Fuca Summer Chum,Chum
+2500|Chimacum Creek Summer Chum,,,unmatched,,strait of juan de fuca,,Strait of Juan de Fuca Summer Chum,Chum
+2500|Dungeness Summer Chum,,,unmatched,,strait of juan de fuca,,Strait of Juan de Fuca Summer Chum,Chum
+2500|Jimmycomelately Creek Summer Chum,,,unmatched,,strait of juan de fuca,,Strait of Juan de Fuca Summer Chum,Chum
+2500|Snow-Salmon Creeks Summer Chum,,,unmatched,,strait of juan de fuca,,Strait of Juan de Fuca Summer Chum,Chum
+2539,18,1.0,stream,100.0,dungeness-east strait,dungeness,Dungeness-East Strait Tribs Fall Chum,Chum
+2567,19,1.0,stream,100.0,deep -east & west twin,deep; east; west twin,Deep Creek-East & West Twin Fall Chum,Chum
+2572,19,1.0,stream,100.0,pysht,pysht; south fork pysht,Pysht Fall Chum,Chum
+2649,21,1.0,stream,100.0,quinault,quinault,Quinault Fall Chum,Chum
+2672,,,unmatched,,grays harbor,,Grays Harbor Fall Chum,Chum
+2748,25,1.0,stream,100.0,grays-,grays; west fork grays,Grays-Chinook Fall Chum,Chum
+2748|Crazy Johnson Creek Fall Chum,25,1.0,stream,100.0,grays-,grays; west fork grays,Grays-Chinook Fall Chum,Chum
+2748|Grays River Mainstem Fall Chum,25,1.0,stream,100.0,grays-,grays; west fork grays,Grays-Chinook Fall Chum,Chum
+2748|Grays River Tributaries Fall Chum,25,1.0,stream,100.0,grays-,grays; west fork grays,Grays-Chinook Fall Chum,Chum
+2748|West Fork Grays River Fall Chum,25,1.0,stream,100.0,grays-,grays; west fork grays,Grays-Chinook Fall Chum,Chum
+2749,25,1.0,stream,100.0,elochoman-skamokawa,elochoman; skamokawa; west fork skamokawa,Elochoman-Skamokawa Fall Chum,Chum
+2749|Elochoman River Fall Chum,25,1.0,stream,100.0,elochoman-skamokawa,elochoman; skamokawa; west fork skamokawa,Elochoman-Skamokawa Fall Chum,Chum
+2749|Skamokawa Creek Fall Chum,25,1.0,stream,100.0,elochoman-skamokawa,elochoman; skamokawa; west fork skamokawa,Elochoman-Skamokawa Fall Chum,Chum
+2752|Coweeman Fall Chum,26,1.0,stream,100.0,cowlitz,cowlitz,Cowlitz Fall Chum,Chum
+2752|Lower Cowlitz Fall Chum,26,1.0,stream,100.0,cowlitz,cowlitz,Cowlitz Fall Chum,Chum
+2752|Toutle Fall Chum,26,1.0,stream,100.0,cowlitz,cowlitz,Cowlitz Fall Chum,Chum
+2753,27,1.0,stream,100.0,kalama,kalama,Kalama Fall Chum,Chum
+2754,,,ambiguous,,salmon,"8 WRIAs: 24, 26, 21, 28, 7, 17, 10, 3",Salmon Creek Fall Chum,Chum
+2755,27,1.0,stream,100.0,lewis,east fork lewis; lewis,Lewis Fall Chum,Chum
+2755|Cedar Creek Fall Chum,27,1.0,stream,100.0,lewis,east fork lewis; lewis,Lewis Fall Chum,Chum
+2755|East Fork Lewis River Fall Chum,27,1.0,stream,100.0,lewis,east fork lewis; lewis,Lewis Fall Chum,Chum
+2755|North Fork Lewis River Fall Chum,27,1.0,stream,100.0,lewis,east fork lewis; lewis,Lewis Fall Chum,Chum
+2756,28,1.0,stream,100.0,washougal,washougal,Washougal Fall Chum,Chum
+2756|I-205 Area (Columbia) Fall Chum,28,1.0,stream,100.0,washougal,washougal,Washougal Fall Chum,Chum
+2756|Washougal River Fall Chum,28,1.0,stream,100.0,washougal,washougal,Washougal Fall Chum,Chum
+2757,,,ambiguous,,upper gorge columbia,"9 WRIAs: 31, 36, 28, 25, 30, 29, 27, 24",Upper Gorge (Columbia) Fall Chum,Chum
+2765,,,ambiguous,,lower gorge columbia,"9 WRIAs: 31, 36, 28, 25, 30, 29, 27, 24",Lower Gorge (Columbia) Fall Chum,Chum
+2765|Duncan Creek Fall Chum,,,ambiguous,,lower gorge columbia,"9 WRIAs: 31, 36, 28, 25, 30, 29, 27, 24",Lower Gorge (Columbia) Fall Chum,Chum
+2765|Duncan Springs Fall Chum,,,ambiguous,,lower gorge columbia,"9 WRIAs: 31, 36, 28, 25, 30, 29, 27, 24",Lower Gorge (Columbia) Fall Chum,Chum
+2765|Hamilton Creek Fall Chum,,,ambiguous,,lower gorge columbia,"9 WRIAs: 31, 36, 28, 25, 30, 29, 27, 24",Lower Gorge (Columbia) Fall Chum,Chum
+2765|Hamilton Springs Fall Chum,,,ambiguous,,lower gorge columbia,"9 WRIAs: 31, 36, 28, 25, 30, 29, 27, 24",Lower Gorge (Columbia) Fall Chum,Chum
+2765|Hardy Creek Fall Chum,,,ambiguous,,lower gorge columbia,"9 WRIAs: 31, 36, 28, 25, 30, 29, 27, 24",Lower Gorge (Columbia) Fall Chum,Chum
+2765|Horsetail Area Fall Chum,,,ambiguous,,lower gorge columbia,"9 WRIAs: 31, 36, 28, 25, 30, 29, 27, 24",Lower Gorge (Columbia) Fall Chum,Chum
+2765|Ives Area Fall Chum,,,ambiguous,,lower gorge columbia,"9 WRIAs: 31, 36, 28, 25, 30, 29, 27, 24",Lower Gorge (Columbia) Fall Chum,Chum
+2765|Lawton Creek Fall Chum,,,ambiguous,,lower gorge columbia,"9 WRIAs: 31, 36, 28, 25, 30, 29, 27, 24",Lower Gorge (Columbia) Fall Chum,Chum
+2765|Multnomah Area Fall Chum,,,ambiguous,,lower gorge columbia,"9 WRIAs: 31, 36, 28, 25, 30, 29, 27, 24",Lower Gorge (Columbia) Fall Chum,Chum
+2765|St. Cloud Area Fall Chum,,,ambiguous,,lower gorge columbia,"9 WRIAs: 31, 36, 28, 25, 30, 29, 27, 24",Lower Gorge (Columbia) Fall Chum,Chum
+2771,24,1.0,wria_name,100.0,willapa bay,willapa,Willapa Bay Fall Chum,Chum
+3030,3,1.0,stream,100.0,samish,samish,Samish Coho,Coho
+3031,27,1.0,wria_name,100.0,north fork lewis,lewis,North Fork Lewis Coho,Coho
+3031|Cedar Creek (NF Lewis) Coho,27,1.0,wria_name,100.0,north fork lewis,lewis,North Fork Lewis Coho,Coho
+3031|North Fork Lewis River Mainstem Coho,27,1.0,wria_name,100.0,north fork lewis,lewis,North Fork Lewis Coho,Coho
+3031|North Fork Lewis River Other Tributaries Coho,27,1.0,wria_name,100.0,north fork lewis,lewis,North Fork Lewis Coho,Coho
+3031|Upper North Fork Lewis Mainstem and Tributaries Coho,27,1.0,wria_name,100.0,north fork lewis,lewis,North Fork Lewis Coho,Coho
+3040,3,0.4884333148095358,stream,100.0,skagit,north fork skagit; skagit; south fork skagit,Skagit Coho,Coho
+3040,4,0.5115666851904642,stream,100.0,skagit,north fork skagit; skagit; south fork skagit,Skagit Coho,Coho
+3060,5,1.0,stream,100.0,stillaguamish,north fork stillaguamish; south fork stillaguamish; stillaguamish,Stillaguamish Coho,Coho
+3080,7,1.0,stream,100.0,snohomish,snohomish,Snohomish Coho,Coho
+3100,7,0.4620254021950852,stream,100.0,south fork skykomish,south fork skokomish; south fork skykomish,South Fork Skykomish Coho,Coho
+3100,16,0.5379745978049149,stream,100.0,south fork skykomish,south fork skokomish; south fork skykomish,South Fork Skykomish Coho,Coho
+3140,,,ambiguous,,green -soos,"5 WRIAs: 9, 26, 24, 19, 1",Green River-Soos Creek Coho,Coho
+3170,10,1.0,wria_name,92.85714285714286,white puyallup,puyallup-white,White River (Puyallup) Coho,Coho
+3180,11,1.0,stream,100.0,nisqually,nisqually,Nisqually Coho,Coho
+3190,12,1.0,stream,100.0,chambers,chambers,Chambers Creek Coho,Coho
+3193,,,unmatched,,deep south sound,,Deep South Sound Tribs Coho,Coho
+3199,13,1.0,stream,100.0,deschutes,deschutes,Deschutes Coho,Coho
+3203,15,1.0,wria_name,100.0,east kitsap,kitsap,East Kitsap Coho,Coho
+3207,,,unmatched,,northeast hood canal,,Northeast Hood Canal Coho,Coho
+3260,,,unmatched,,quilcene-dabob bays,,Quilcene-Dabob Bays Coho,Coho
+3270,17,1.0,stream,100.0,chimacum,chimacum,Chimacum Creek Coho,Coho
+3273,,,unmatched,,discovery bay,,Discovery Bay Coho,Coho
+3277,,,unmatched,,sequim bay,,Sequim Bay Coho,Coho
+3290,18,0.5884752678474797,stream,100.0,morse,morse,Morse Creek Coho,Coho
+3290,38,0.41152473215252033,stream,100.0,morse,morse,Morse Creek Coho,Coho
+3310,19,1.0,stream,100.0,salt,salt,Salt Creek Coho,Coho
+3320,19,1.0,stream,100.0,lyre,lyre,Lyre Coho,Coho
+3330,19,1.0,stream,100.0,pysht-twin-deep,deep; east fork deep; east twin; pysht; south fork pysht; twin,Pysht-Twin-Deep Creek Coho,Coho
+3340,19,1.0,stream,100.0,clallam,clallam,Clallam Coho,Coho
+3350,19,1.0,stream,100.0,hoko,hoko,Hoko Coho,Coho
+3360,19,1.0,stream,100.0,sekiu-sail,north fork sekiu; sail; sekiu; south fork sekiu,Sekiu-Sail Coho,Coho
+3400,20,1.0,stream,100.0,sol duc,north fork sol duc; sol duc; south fork sol duc,Sol Duc Summer Coho,Coho
+3405,20,1.0,stream,100.0,sol duc,north fork sol duc; sol duc; south fork sol duc,Sol Duc Fall Coho,Coho
+3410,20,1.0,stream,100.0,dickey,dickey; east fork dickey; middle fork dickey; west fork dickey,Dickey Fall Coho,Coho
+3420,20,1.0,stream,100.0,bogachiel,bogachiel,Bogachiel Fall Coho,Coho
+3430,20,1.0,stream,100.0,calawah,calawah; north fork calawah; south fork calawah,Calawah Fall Coho,Coho
+3450,20,1.0,stream,100.0,hoh,hoh; south fork hoh,Hoh Coho,Coho
+3470,21,1.0,stream,100.0,queets,queets,Queets Coho,Coho
+3480,,,ambiguous,,clearwater,"5 WRIAs: 21, 27, 10, 24, 1",Clearwater Coho,Coho
+3490,,,ambiguous,,salmon,"10 WRIAs: 26, 28, 24, 21, 23, 7, 10, 17",Salmon River Coho,Coho
+3510,21,1.0,stream,100.0,quinault,north fork quinault; quinault,Quinault Coho,Coho
+3520,21,0.578668866871025,stream,100.0,cook,cook,Cook Creek Coho,Coho
+3520,22,0.4213311331289749,stream,100.0,cook,cook,Cook Creek Coho,Coho
+3550,22,1.0,stream,100.0,humptulips,east fork humptulips; humptulips; west fork humptulips,Humptulips Coho,Coho
+3560,22,1.0,stream,100.0,hoquiam,east fork hoquiam; hoquiam; middle fork hoquiam; west fork hoquiam,Hoquiam Coho,Coho
+3580,22,1.0,stream,100.0,wishkah,east fork wishkah; west fork wishkah; wishkah,Wishkah Coho,Coho
+3590,22,1.0,stream,100.0,wynoochee,wynoochee,Wynoochee Coho,Coho
+3600,22,1.0,stream,100.0,satsop,east fork satsop; middle fork satsop; satsop; west fork satsop,Satsop Coho,Coho
+3605,22,0.283837773237696,stream,100.0,chehalis,chehalis; east fork chehalis; south fork chehalis; west fork chehalis,Chehalis Coho,Coho
+3605,23,0.716162226762304,stream,100.0,chehalis,chehalis; east fork chehalis; south fork chehalis; west fork chehalis,Chehalis Coho,Coho
+3610,,,unmatched,,south bay,,South Bay Coho,Coho
+3621,24,1.0,stream,100.0,north -smith,east fork north; north; smith,North River-Smith Creek Coho,Coho
+3622,24,1.0,stream,100.0,willapa,south fork willapa; willapa,Willapa Coho,Coho
+3623,24,1.0,stream,100.0,palix-niawiakum,middle fork palix; niawiakum; north fork palix; south fork palix,Palix-Niawiakum Coho,Coho
+3624,24,1.0,stream,100.0,nemah,middle nemah; north nemah; south nemah,Nemah Coho,Coho
+3625,24,1.0,stream,100.0,naselle,naselle; north naselle; south naselle,Naselle Coho,Coho
+3626,,,ambiguous,,bear,"18 WRIAs: 8, 26, 20, 7, 15, 24, 22, 9",Bear River Coho,Coho
+3630,25,1.0,stream,100.0,grays-,east fork grays; grays; south fork grays; west fork grays,Grays-Chinook Coho,Coho
+3645,25,1.0,stream,100.0,elochoman-skamokawa,east fork elochoman; elochoman; north fork elochoman; skamokawa; west fork elochoman; west fork skamokawa,Elochoman-Skamokawa Coho,Coho
+3666,25,1.0,stream,100.0,mill-abernathy-germany,germany; mill; north fork mill; south fork mill,Mill-Abernathy-Germany Creeks Coho,Coho
+3666|Abernathy Creek Coho,25,1.0,stream,100.0,mill-abernathy-germany,germany; mill; north fork mill; south fork mill,Mill-Abernathy-Germany Creeks Coho,Coho
+3666|Germany Creek Coho,25,1.0,stream,100.0,mill-abernathy-germany,germany; mill; north fork mill; south fork mill,Mill-Abernathy-Germany Creeks Coho,Coho
+3666|Mill Creek Coho,25,1.0,stream,100.0,mill-abernathy-germany,germany; mill; north fork mill; south fork mill,Mill-Abernathy-Germany Creeks Coho,Coho
+3692,26,1.0,stream,100.0,lower cowlitz,cowlitz,Lower Cowlitz Coho,Coho
+3692|Lower Cowlitz River Tributaries Coho,26,1.0,stream,100.0,lower cowlitz,cowlitz,Lower Cowlitz Coho,Coho
+3694,26,1.0,wria_name,100.0,upper cowlitz cispus,cowlitz,Upper Cowlitz and Cispus Coho,Coho
+3696,26,1.0,stream,100.0,tilton,east fork tilton; north fork tilton; south fork tilton; tilton; west fork tilton,Tilton Coho,Coho
+3700,26,1.0,stream,100.0,coweeman,coweeman,Coweeman Coho,Coho
+3720,26,1.0,stream,100.0,south fork toutle,south fork toutle,South Fork Toutle Coho,Coho
+3740,27,1.0,stream,100.0,kalama,kalama,Kalama Coho,Coho
+3760,27,1.0,stream,100.0,east fork lewis,east fork lewis,East Fork Lewis Coho,Coho
+3770,,,ambiguous,,salmon,"10 WRIAs: 26, 28, 24, 21, 23, 7, 10, 17",Salmon Creek Coho,Coho
+3780,28,1.0,stream,100.0,washougal,washougal; west fork washougal,Washougal Coho,Coho
+3790,,,ambiguous,,lower gorge columbia,"17 WRIAs: 31, 25, 29, 36, 27, 50, 28, 40",Lower Gorge (Columbia) Coho,Coho
+3792,,,ambiguous,,upper gorge columbia,"17 WRIAs: 31, 25, 29, 36, 27, 50, 28, 40",Upper Gorge (Columbia) Coho,Coho
+3792|Wind River Coho,,,ambiguous,,upper gorge columbia,"17 WRIAs: 31, 25, 29, 36, 27, 50, 28, 40",Upper Gorge (Columbia) Coho,Coho
+3793,26,1.0,stream,100.0,north fork toutle,north fork toutle,North Fork Toutle Coho,Coho
+3793|Green River (NF Toutle) Coho,26,1.0,stream,100.0,north fork toutle,north fork toutle,North Fork Toutle Coho,Coho
+3793|North Fork Toutle River Coho,26,1.0,stream,100.0,north fork toutle,north fork toutle,North Fork Toutle Coho,Coho
+3800,30,1.0,stream,100.0,klickitat,klickitat,Klickitat Coho,Coho
+3805,37,0.536086072306336,stream,100.0,yakima,yakima,Yakima Coho,Coho
+3805,39,0.46391392769366396,stream,100.0,yakima,yakima,Yakima Coho,Coho
+4140,1,1.0,stream,100.0,nooksack,middle fork nooksack; nooksack; north fork nooksack; south fork nooksack,Nooksack Pink,Pink
+4195,3,0.4884333148096022,stream,100.0,skagit,north fork skagit; skagit; south fork skagit,Skagit Pink,Pink
+4195,4,0.5115666851903978,stream,100.0,skagit,north fork skagit; skagit; south fork skagit,Skagit Pink,Pink
+4300,5,1.0,stream,100.0,stillaguamish,north fork stillaguamish; south fork stillaguamish; stillaguamish,Stillaguamish Pink,Pink
+4455,7,1.0,stream,100.0,snohomish -,snohomish,Snohomish Odd-Year Pink,Pink
+4465,7,1.0,stream,100.0,snohomish -,snohomish,Snohomish Even-Year Pink,Pink
+4520,10,1.0,stream,100.0,puyallup,north puyallup; puyallup; south puyallup,Puyallup Pink,Pink
+4585,11,1.0,stream,100.0,nisqually,nisqually,Nisqually Pink,Pink
+4650,16,1.0,stream,100.0,hamma hamma,hamma hamma,Hamma Hamma Pink,Pink
+4715,16,1.0,stream,100.0,duckabush,duckabush,Duckabush Pink,Pink
+4780,16,1.0,stream,100.0,dosewallips,dosewallips,Dosewallips Pink,Pink
+4785,18,1.0,stream,100.0,lower dungeness,dungeness,Lower Dungeness Pink,Pink
+4789,18,1.0,stream,100.0,upper dungeness,dungeness,Upper Dungeness Pink,Pink
+4975,18,1.0,stream,100.0,elwha,elwha,Elwha Pink,Pink
+5100,4,1.0,stream,100.0,baker,baker,Baker Sockeye,Sockeye
+5200,8,1.0,stream,100.0,lake washington-sammamish,sammamish,Lake Washington-Sammamish Tribs Sockeye,Sockeye
+5300,,,unmatched,,lake washington beach spawning,,Lake Washington Beach Spawning Sockeye,Sockeye
+5400,8,1.0,stream,100.0,cedar,cedar,Cedar Sockeye,Sockeye
+5500,20,1.0,stream,100.0,ozette,ozette,Ozette Sockeye,Sockeye
+5600,,,unmatched,,lake pleasant,,Lake Pleasant Sockeye,Sockeye
+5700,21,1.0,stream,100.0,quinault,quinault,Quinault Sockeye,Sockeye
+5800,45,1.0,stream,100.0,wenatchee,wenatchee,Wenatchee Sockeye,Sockeye
+5900,49,1.0,stream,100.0,okanogan,okanogan,Okanogan Sockeye,Sockeye
+6015,1,1.0,stream,100.0,nooksack,middle fork nooksack; nooksack; north fork nooksack; south fork nooksack,Nooksack Winter Steelhead,Steelhead
+6042,3,1.0,stream,100.0,samish,samish,Samish Winter Steelhead,Steelhead
+6049,3,0.48858067300860625,stream,100.0,skagit,north fork skagit; skagit; south fork skagit,Skagit River Summer and Winter Steelhead,Steelhead
+6049,4,0.5114193269913938,stream,100.0,skagit,north fork skagit; skagit; south fork skagit,Skagit River Summer and Winter Steelhead,Steelhead
+6091,5,1.0,stream,100.0,stillaguamish,north fork stillaguamish; south fork stillaguamish; stillaguamish,Stillaguamish Winter Steelhead,Steelhead
+6117,7,1.0,stream,100.0,snohomish-skykomish,north fork skykomish; skykomish; snohomish; south fork skykomish,Snohomish-Skykomish Winter Steelhead,Steelhead
+6121,5,0.22569512685852725,stream,100.0,pilchuck,pilchuck,Pilchuck Winter Steelhead,Steelhead
+6121,7,0.7743048731414728,stream,100.0,pilchuck,pilchuck,Pilchuck Winter Steelhead,Steelhead
+6140,7,1.0,stream,100.0,snoqualmie,snoqualmie,Snoqualmie Winter Steelhead,Steelhead
+6147,7,1.0,stream,100.0,tolt,north fork tolt; south fork tolt; tolt,Tolt Summer Steelhead,Steelhead
+6156,,,ambiguous,,cedar,"10 WRIAs: 27, 8, 29, 23, 20, 24, 26, 30",Cedar River Winter Steelhead,Steelhead
+6158,,,unmatched,,north lake washington lake sammamish,,North Lake Washington and Lake Sammamish Winter Steelhead,Steelhead
+6175,9,1.0,wria_name,92.85714285714286,green duwamish,duwamish-green,Green River (Duwamish) Winter Steelhead,Steelhead
+6183,,,unmatched,,puyallup carbon,,Puyallup/Carbon Winter Steelhead,Steelhead
+6189,10,1.0,wria_name,92.85714285714286,white puyallup,puyallup-white,White River (Puyallup) Winter Steelhead,Steelhead
+6203,11,1.0,stream,100.0,nisqually,nisqually,Nisqually Winter Steelhead,Steelhead
+6219,,,unmatched,,south sound,,South Sound Tributaries Winter Steelhead,Steelhead
+6223,,,unmatched,,east hood canal,,East Hood Canal Winter Steelhead,Steelhead
+6225,,,unmatched,,south hood canal,,South Hood Canal Winter Steelhead,Steelhead
+6225|Tahuya Winter Steelhead,,,unmatched,,south hood canal,,South Hood Canal Winter Steelhead,Steelhead
+6225|Union Winter Steelhead,,,unmatched,,south hood canal,,South Hood Canal Winter Steelhead,Steelhead
+6245,16,1.0,stream,100.0,skokomish,north fork skokomish; skokomish; south fork skokomish,Skokomish Winter Steelhead,Steelhead
+6247,,,unmatched,,west hood canal,,West Hood Canal Winter Steelhead,Steelhead
+6247|Dosewallips Winter Steelhead,,,unmatched,,west hood canal,,West Hood Canal Winter Steelhead,Steelhead
+6247|Duckabush Winter Steelhead,,,unmatched,,west hood canal,,West Hood Canal Winter Steelhead,Steelhead
+6247|Hamma Hamma Winter Steelhead,,,unmatched,,west hood canal,,West Hood Canal Winter Steelhead,Steelhead
+6247|Quilcene-Dabob Bays Winter Steelhead,,,unmatched,,west hood canal,,West Hood Canal Winter Steelhead,Steelhead
+6289,,,unmatched,,sequim discovery bays,,Sequim and Discovery Bays Tributaries Winter Steelhead,Steelhead
+6301,18,1.0,stream,100.0,dungeness,dungeness,Dungeness Winter Steelhead,Steelhead
+6308,,,unmatched,,strait of juan de fuca independent,,Strait of Juan de Fuca Independent Tributaries Winter Steelhead,Steelhead
+6322,18,1.0,stream,100.0,elwha,elwha,Elwha Winter Steelhead,Steelhead
+6329,19,1.0,stream,100.0,salt -independents,salt,Salt Creek-Independents Winter Steelhead,Steelhead
+6343,19,1.0,stream,100.0,pysht-independents,pysht; south fork pysht,Pysht-Independents Winter Steelhead,Steelhead
+6350,19,1.0,stream,100.0,clallam,clallam,Clallam Winter Steelhead,Steelhead
+6357,19,1.0,stream,100.0,hoko,hoko,Hoko Winter Steelhead,Steelhead
+6384,20,1.0,stream,100.0,quillayute-bogachiel,bogachiel; north fork bogachiel; quillayute,Quillayute-Bogachiel Winter Steelhead,Steelhead
+6387,20,1.0,stream,100.0,dickey,dickey; east fork dickey; middle fork dickey; west fork dickey,Dickey Winter Steelhead,Steelhead
+6399,20,1.0,stream,100.0,sol duc,north fork sol duc; sol duc; south fork sol duc,Sol Duc Winter Steelhead,Steelhead
+6434,20,1.0,stream,100.0,calawah,calawah; north fork calawah; south fork calawah,Calawah Winter Steelhead,Steelhead
+6448,20,1.0,stream,100.0,goodman,goodman,Goodman Creek Winter Steelhead,Steelhead
+6462,20,1.0,stream,100.0,hoh,hoh; south fork hoh,Hoh Winter Steelhead,Steelhead
+6483,21,1.0,stream,100.0,queets,queets,Queets Winter Steelhead,Steelhead
+6497,,,ambiguous,,clearwater,"5 WRIAs: 21, 27, 10, 1, 24",Clearwater Winter Steelhead,Steelhead
+6518,21,1.0,stream,100.0,upper quinault,north fork quinault; quinault,Upper Quinault Winter Steelhead,Steelhead
+6525,21,1.0,stream,100.0,lower quinault,north fork quinault; quinault,Lower Quinault Winter Steelhead,Steelhead
+6532,21,1.0,stream,100.0,moclips,moclips; north fork moclips,Moclips Winter Steelhead,Steelhead
+6553,22,1.0,stream,100.0,humptulips,east fork humptulips; humptulips; west fork humptulips,Humptulips Winter Steelhead,Steelhead
+6560,22,1.0,stream,100.0,hoquiam,east fork hoquiam; hoquiam; middle fork hoquiam; west fork hoquiam,Hoquiam Winter Steelhead,Steelhead
+6574,22,0.3833032923349248,stream,100.0,chehalis,chehalis; east fork chehalis; south fork chehalis; west fork chehalis,Chehalis Winter Steelhead,Steelhead
+6574,23,0.6166967076650752,stream,100.0,chehalis,chehalis; east fork chehalis; south fork chehalis; west fork chehalis,Chehalis Winter Steelhead,Steelhead
+6581,22,1.0,stream,100.0,wishkah,east fork wishkah; west fork wishkah; wishkah,Wishkah Winter Steelhead,Steelhead
+6588,22,1.0,stream,100.0,wynoochee,wynoochee,Wynoochee Winter Steelhead,Steelhead
+6595,22,1.0,stream,100.0,satsop,east fork satsop; middle fork satsop; satsop; west fork satsop,Satsop Winter Steelhead,Steelhead
+6609,23,1.0,stream,100.0,skookumchuck-newaukum,middle fork newaukum; newaukum; north fork newaukum; skookumchuck; south fork newaukum,Skookumchuck-Newaukum Winter Steelhead,Steelhead
+6616,24,1.0,stream,100.0,north -smith,east fork north; north; smith,North River-Smith Creek Winter Steelhead,Steelhead
+6623,24,1.0,stream,100.0,willapa,south fork willapa; willapa,Willapa Winter Steelhead,Steelhead
+6630,24,1.0,stream,100.0,palix,north fork palix; south fork palix,Palix Winter Steelhead,Steelhead
+6637,24,1.0,stream,100.0,nemah,middle nemah; north nemah; south nemah,Nemah Winter Steelhead,Steelhead
+6644,24,1.0,stream,100.0,naselle,naselle; north naselle; south naselle,Naselle Winter Steelhead,Steelhead
+6651,,,ambiguous,,bear,"22 WRIAs: 20, 8, 26, 0, 27, 7, 1, 5",Bear River Winter Steelhead,Steelhead
+6658,25,1.0,stream,100.0,grays-,east fork grays; grays; south fork grays; west fork grays,Grays-Chinook Winter Steelhead,Steelhead
+6658|Grays River Winter Steelhead,25,1.0,stream,100.0,grays-,east fork grays; grays; south fork grays; west fork grays,Grays-Chinook Winter Steelhead,Steelhead
+6668,25,1.0,stream,100.0,elochoman-skamokawa,east fork elochoman; elochoman; north fork elochoman; skamokawa; west fork elochoman; west fork skamokawa,Elochoman-Skamokawa Winter Steelhead,Steelhead
+6668|Elochoman River Winter Steelhead,25,1.0,stream,100.0,elochoman-skamokawa,east fork elochoman; elochoman; north fork elochoman; skamokawa; west fork elochoman; west fork skamokawa,Elochoman-Skamokawa Winter Steelhead,Steelhead
+6668|Skamokawa Creek Winter Steelhead,25,1.0,stream,100.0,elochoman-skamokawa,east fork elochoman; elochoman; north fork elochoman; skamokawa; west fork elochoman; west fork skamokawa,Elochoman-Skamokawa Winter Steelhead,Steelhead
+6682,25,1.0,stream,100.0,mill-abernathy-germany,germany; mill; north fork mill; south fork mill,Mill-Abernathy-Germany Creeks Winter Steelhead,Steelhead
+6682|Abernathy Creek Winter Steelhead,25,1.0,stream,100.0,mill-abernathy-germany,germany; mill; north fork mill; south fork mill,Mill-Abernathy-Germany Creeks Winter Steelhead,Steelhead
+6682|Germany Creek Winter Steelhead,25,1.0,stream,100.0,mill-abernathy-germany,germany; mill; north fork mill; south fork mill,Mill-Abernathy-Germany Creeks Winter Steelhead,Steelhead
+6682|Mill Creek Winter Steelhead,25,1.0,stream,100.0,mill-abernathy-germany,germany; mill; north fork mill; south fork mill,Mill-Abernathy-Germany Creeks Winter Steelhead,Steelhead
+6701,26,1.0,stream,100.0,lower cowlitz,cowlitz,Lower Cowlitz Winter Steelhead,Steelhead
+6702,26,1.0,wria_name,100.0,upper cowlitz cispus,cowlitz,Upper Cowlitz and Cispus Winter Steelhead,Steelhead
+6704,26,1.0,stream,100.0,tilton,east fork tilton; north fork tilton; south fork tilton; tilton; west fork tilton,Tilton Winter Steelhead,Steelhead
+6707,26,1.0,stream,100.0,coweeman,coweeman,Coweeman Winter Steelhead,Steelhead
+6714,26,1.0,stream,100.0,north fork toutle,north fork toutle,North Fork Toutle Winter Steelhead,Steelhead
+6714|Green River (NF Toutle) Winter Steelhead,26,1.0,stream,100.0,north fork toutle,north fork toutle,North Fork Toutle Winter Steelhead,Steelhead
+6714|North Fork Toutle River Winter Steelhead,26,1.0,stream,100.0,north fork toutle,north fork toutle,North Fork Toutle Winter Steelhead,Steelhead
+6721,26,1.0,stream,100.0,south fork toutle,south fork toutle,South Fork Toutle Winter Steelhead,Steelhead
+6735,27,1.0,stream,100.0,kalama,kalama; north fork kalama,Kalama Summer Steelhead,Steelhead
+6742,27,1.0,stream,100.0,kalama,kalama; north fork kalama,Kalama Winter Steelhead,Steelhead
+6763,27,1.0,stream,100.0,east fork lewis,east fork lewis,East Fork Lewis Summer Steelhead,Steelhead
+6770,27,1.0,stream,100.0,east fork lewis,east fork lewis,East Fork Lewis Winter Steelhead,Steelhead
+6784,28,1.0,stream,100.0,washougal,washougal; west fork washougal,Washougal Summer Steelhead,Steelhead
+6791,28,1.0,stream,100.0,washougal,washougal; west fork washougal,Washougal Winter Steelhead,Steelhead
+6795,,,ambiguous,,lower gorge columbia,"17 WRIAs: 25, 29, 27, 31, 28, 36, 54, 50",Lower Gorge (Columbia) Winter Steelhead,Steelhead
+6795|Greenleaf Creek Winter Steelhead,,,ambiguous,,lower gorge columbia,"17 WRIAs: 25, 29, 27, 31, 28, 36, 54, 50",Lower Gorge (Columbia) Winter Steelhead,Steelhead
+6795|Hamilton Creek Winter Steelhead,,,ambiguous,,lower gorge columbia,"17 WRIAs: 25, 29, 27, 31, 28, 36, 54, 50",Lower Gorge (Columbia) Winter Steelhead,Steelhead
+6795|Woodard Creek Winter Steelhead,,,ambiguous,,lower gorge columbia,"17 WRIAs: 25, 29, 27, 31, 28, 36, 54, 50",Lower Gorge (Columbia) Winter Steelhead,Steelhead
+6805,29,1.0,stream,100.0,wind upper gorge,wind,Wind River (Upper Gorge) Summer Steelhead,Steelhead
+6810,,,ambiguous,,upper gorge columbia,"17 WRIAs: 25, 29, 27, 31, 28, 36, 54, 50",Upper Gorge (Columbia) Winter Steelhead,Steelhead
+6810|Wind River Winter Steelhead,,,ambiguous,,upper gorge columbia,"17 WRIAs: 25, 29, 27, 31, 28, 36, 54, 50",Upper Gorge (Columbia) Winter Steelhead,Steelhead
+6830,30,1.0,stream,100.0,klickitat,klickitat; west fork klickitat,Klickitat Summer and Winter Steelhead,Steelhead
+6830|Klickitat Summer Steelhead,30,1.0,stream,100.0,klickitat,klickitat; west fork klickitat,Klickitat Summer and Winter Steelhead,Steelhead
+6830|Klickitat Winter Steelhead,30,1.0,stream,100.0,klickitat,klickitat; west fork klickitat,Klickitat Summer and Winter Steelhead,Steelhead
+6854,0,0.528844278356349,stream,100.0,walla walla,north fork walla walla; south fork walla walla; walla walla,Walla Walla Summer Steelhead,Steelhead
+6854,32,0.471155721643651,stream,100.0,walla walla,north fork walla walla; south fork walla walla; walla walla,Walla Walla Summer Steelhead,Steelhead
+6861,32,1.0,stream,100.0,touchet,north fork touchet; south fork touchet; touchet,Touchet Summer Steelhead,Steelhead
+6868,35,1.0,stream,100.0,tucannon,tucannon,Tucannon Summer Steelhead,Steelhead
+6875,35,1.0,stream,100.0,asotin,asotin; north fork asotin; south fork asotin,Asotin Creek Summer Steelhead,Steelhead
+6884,0,1.0,stream,100.0,joseph,joseph,Joseph Creek Summer Steelhead,Steelhead
+6888,37,1.0,stream,100.0,satus,satus,Satus Creek Summer Steelhead,Steelhead
+6890,37,1.0,stream,100.0,toppenish,north fork toppenish; south fork toppenish; toppenish,Toppenish Creek Summer Steelhead,Steelhead
+6892,38,1.0,stream,100.0,naches,naches,Naches Summer Steelhead,Steelhead
+6894,37,0.5360081441700658,stream,100.0,upper yakima,yakima,Upper Yakima Summer Steelhead,Steelhead
+6894,39,0.4639918558299342,stream,100.0,upper yakima,yakima,Upper Yakima Summer Steelhead,Steelhead
+6896,45,1.0,stream,100.0,wenatchee,wenatchee,Wenatchee Summer Steelhead,Steelhead
+6903,46,1.0,stream,100.0,entiat,entiat,Entiat Summer Steelhead,Steelhead
+6912,48,1.0,stream,100.0,methow,methow,Methow Summer Steelhead,Steelhead
+6920,49,1.0,stream,100.0,okanogan,okanogan,Okanogan Summer Steelhead,Steelhead

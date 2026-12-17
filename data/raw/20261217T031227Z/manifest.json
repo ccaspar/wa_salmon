@@ -1,0 +1,45 @@
+{
+ "snapshot": "20261217T031227Z",
+ "retrieved_utc": "2026-12-17T03:12:57.968736+00:00",
+ "files": {
+  "fish_passage_sites.parquet": {
+   "source": "https://services8.arcgis.com/rGGrs6HCnw87OFOT/ArcGIS/rest/services/WDFW_FishPassageSite/FeatureServer/0",
+   "rows": 60381,
+   "sha256": "f3791f20f9387ade500c79215338d7362a83f8c7b38cee1c9308340e4cfe55db"
+  },
+  "swifd.parquet": {
+   "source": "https://geodataservices.wdfw.wa.gov/arcgis/rest/services/MapServices/SWIFD/MapServer/0",
+   "rows": 73382,
+   "sha256": "ce6ea35f8d618f7084b27ba412f92de8b88b50331bdfef495a661973e0ca6c02"
+  },
+  "region_wria_shares.parquet": {
+   "source": "https://geodataservices.wdfw.wa.gov/arcgis/rest/services/ApplicationServices/SalmonRecovery/MapServer/0",
+   "rows": 75,
+   "sha256": "ec4594e58c578c15a49196cd7fb3ce3a440cae36f1a165907aefce6b3d0b8c96"
+  },
+  "spi_escapement.parquet": {
+   "source": "https://data.wa.gov/d/65me-p2av",
+   "rows": 30663,
+   "sha256": "478d75e6c17065f9c2ab8a753a65e0c09a5b5a490f889a1a9def16c493e9bc5c"
+  },
+  "spi_populations.parquet": {
+   "source": "https://data.wa.gov/d/ncqh-ypvf",
+   "rows": 520,
+   "sha256": "a1f3724ca1bc5522168807a2dccb1062867008bd477727df02c55c4907630156"
+  },
+  "cap_nosa.parquet": {
+   "source": "https://data.wa.gov/d/x25s-cxg8",
+   "rows": 7687,
+   "sha256": "ce680cd426cc99c0178aa0b30176e43cfce10c9d9aefdccb1f22d00850ce2dfb"
+  },
+  "swifd_anadromous_geometry.parquet": {
+   "source": "https://geodataservices.wdfw.wa.gov/arcgis/rest/services/MapServices/SWIFD/MapServer/0",
+   "rows": 51906,
+   "sha256": "f3ee710278551fe7f70da4b4abd11b183eb1dfc813fb2664d2435ea41ae55c30"
+  },
+  "fish_passage_domains.json": {
+   "source": "https://services8.arcgis.com/rGGrs6HCnw87OFOT/ArcGIS/rest/services/WDFW_FishPassageSite/FeatureServer/0",
+   "sha256": "dfa1fd67069f44635784544e30d2b45c0e036aa208aff6e9cbd8d0904d110b04"
+  }
+ }
+}

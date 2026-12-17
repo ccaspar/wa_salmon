@@ -1,0 +1,13 @@
+{
+ "snapshot": "20261217T031227Z",
+ "dose_threshold": 0.11530788377550888,
+ "species_radius_m": 250,
+ "onset": {
+  "Pink": 2,
+  "Sockeye": 4,
+  "Chinook": 4,
+  "Chum": 4,
+  "Coho": 3,
+  "Steelhead": 5
+ }
+}
