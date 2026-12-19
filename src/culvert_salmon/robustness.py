@@ -13,7 +13,7 @@ import pandas as pd
 import pyfixest as pf
 
 from culvert_salmon import analysis as A
-from culvert_salmon import cli, config, treatment
+from culvert_salmon import config, ingest, pipeline
 
 log = logging.getLogger(__name__)
 
@@ -41,8 +41,8 @@ def threshold_diagnostics(inp: dict) -> pd.DataFrame:
     showed the estimate changes sign with the threshold; see analysis_plan changelog v2.3."""
     rows = []
     for label, q in [("any exposure", None), ("25th pct", 0.25), ("median (main)", 0.5), ("75th pct", 0.75)]:
-        thr = 1e-9 if q is None else cli.median_threshold(inp, q=q)
-        p = cli.make_panel(inp, thr)
+        thr = 1e-9 if q is None else pipeline.median_threshold(inp, q=q)
+        p = pipeline.make_panel(inp, thr)
         res, s = A.estimate(p, A.MAIN)
         pt, lead = A.pretrend_test(s, A.MAIN)
         nodip, _ = A.estimate(p[~p["rel_year"].between(-8, -4)], A.MAIN)
@@ -87,48 +87,60 @@ def _row(name: str, panel: pd.DataFrame, boot: bool = True, min_pre: int = 1, no
 
 
 def run() -> None:
-    inp = cli.build_inputs()
-    thr = cli.median_threshold(inp)
-    base = cli.make_panel(inp, thr)
+    inp = pipeline.build_inputs()
+    thr = pipeline.median_threshold(inp)
+    base = pipeline.make_panel(inp, thr)
     rows = [_row("Main specification", base, note=f"threshold {thr:.3f}")]
 
     for q, label in [
         (0.25, "Threshold: 25th percentile of exposure"),
         (0.75, "Threshold: 75th percentile of exposure"),
     ]:
-        t = cli.median_threshold(inp, q=q)
-        rows.append(_row(label, cli.make_panel(inp, t), note=f"threshold {t:.3f}"))
-    rows.append(_row("Threshold: any exposure", cli.make_panel(inp, 1e-9), note="dose > 0"))
+        t = pipeline.median_threshold(inp, q=q)
+        rows.append(_row(label, pipeline.make_panel(inp, t), note=f"threshold {t:.3f}"))
+    rows.append(_row("Threshold: any exposure", pipeline.make_panel(inp, 1e-9), note="dose > 0"))
 
-    t = cli.median_threshold(inp, dose_col="n_per_km")
+    t = pipeline.median_threshold(inp, dose_col="n_per_km")
     rows.append(
         _row(
             "Dose: corrected sites per km (no imputation)",
-            cli.make_panel(inp, t, dose_col="n_per_km"),
+            pipeline.make_panel(inp, t, dose_col="n_per_km"),
             note=f"threshold {t:.4f}/km",
         )
     )
-    t = cli.median_threshold(inp, gain_col="habitat_gain_km")
-    rows.append(_row("Dose: observed habitat gain only", cli.make_panel(inp, t, gain_col="habitat_gain_km")))
-    t = cli.median_threshold(inp, species_col="species")
+    # v3: the v2 primary dose (summed WDFW gain, 66% imputed) becomes a robustness row. Its own
+    # species and gain variants are in reports/tables/v2/robustness.csv.
+    t = pipeline.median_threshold(inp, dose="v2")
     rows.append(
-        _row("Species: FPDSI-listed only (no SWIFD fill)", cli.make_panel(inp, t, species_col="species"))
-    )
-    for r in (100, 500):
-        alt = dict(
-            inp,
-            barriers=treatment.assign_species(
-                inp["barriers"].drop(columns=["species_swifd", "species_final", "species_source"]),
-                inp["geo"],
-                r,
-            ),
+        _row(
+            "Dose: v2 summed WDFW gain (imputed)",
+            pipeline.make_panel(inp, t, dose="v2"),
+            note=f"threshold {t:.3f}",
         )
-        rows.append(_row(f"Species: SWIFD radius {r} m", cli.make_panel(alt, cli.median_threshold(alt))))
-    alt = dict(inp, correction_year_col="correction_year_last")
-    rows.append(_row("Timing: last correction year", cli.make_panel(alt, cli.median_threshold(alt))))
+    )
+    for opts, label in [
+        ({"passability": "binary"}, "Network: every barrier blocks fully (binary)"),
+        ({"unknown_status": "block"}, "Network: unknown-status sites block"),
+        ({"open_from": "survey"}, "Network: open barriers block only from survey year"),
+    ]:
+        alt = dict(inp, net_options=opts, _treat_cache={})
+        t = pipeline.median_threshold(alt)
+        rows.append(_row(label, pipeline.make_panel(alt, t), note=f"threshold {t:.3f}"))
+    tol = inp["net"]["tol"]
+    for f, label in [(0.5, "Network: half the snap tolerance"), (2.0, "Network: double the snap tolerance")]:
+        net = pipeline.network_inputs(ingest.current(), inp["barriers"], inp["geo"], tol_m=tol * f)
+        alt = dict(inp, net=net, _treat_cache={})
+        t = pipeline.median_threshold(alt)
+        rows.append(_row(label, pipeline.make_panel(alt, t), note=f"{tol * f:.0f} m; threshold {t:.3f}"))
+    alt = dict(inp, correction_year_col="correction_year_last", _treat_cache={})
+    rows.append(
+        _row("Timing: last correction year", pipeline.make_panel(alt, pipeline.median_threshold(alt)))
+    )
 
-    nat = cli.build_inputs(natural_only=True)
-    rows.append(_row("Outcome: natural-origin series only", cli.make_panel(nat, cli.median_threshold(nat))))
+    nat = pipeline.build_inputs(natural_only=True, net=inp["net"])
+    rows.append(
+        _row("Outcome: natural-origin series only", pipeline.make_panel(nat, pipeline.median_threshold(nat)))
+    )
     rows.append(_row("Sample: >= 5 untreated years per stock", base, min_pre=5))
     # The BJS pre-trend test shows treated stocks 0.25-0.40 log points low 4-8 years before
     # treatment. Those dip years pull each stock's fixed effect down and Y(0) with it, biasing
@@ -162,7 +174,7 @@ def run() -> None:
         )
     )
 
-    zp = cli.make_panel(inp, thr, keep_zeros=True)
+    zp = pipeline.make_panel(inp, thr, keep_zeros=True)
     pr = poisson_att(zp)
     rows.append(dict(check="Outcome: Poisson incl. zero counts", note="log(sum y / sum mu0)", **pr))
 

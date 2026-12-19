@@ -1,0 +1,354 @@
+stock_id,species,first_treat_v2,first_treat_network
+1008,Chinook,2005,0
+1016,Chinook,2005,0
+1032,Chinook,0,0
+1040,Chinook,0,0
+1048,Chinook,0,0
+1056,Chinook,0,0
+1064,Chinook,0,0
+1072,Chinook,0,0
+1081,Chinook,0,2007
+1083,Chinook,0,2007
+1106,Chinook,0,2020
+1108,Chinook,0,2020
+1113,Chinook,0,0
+1113|Lower Cowlitz River Spring Chinook,Chinook,0,0
+1128,Chinook,2004,0
+1144,Chinook,2004,0
+1160,Chinook,2021,0
+1176,Chinook,0,0
+1184,Chinook,0,0
+1200,Chinook,2012,2016
+1208,Chinook,0,0
+1236,Chinook,0,0
+1236|Dosewallips Chinook,Chinook,0,0
+1236|Duckabush Chinook,Chinook,0,0
+1236|Hamma Hamma Chinook,Chinook,0,0
+1240,Chinook,2021,2012
+1248,Chinook,2021,2012
+1256,Chinook,2016,0
+1288,Chinook,0,0
+1291,Chinook,0,0
+1304,Chinook,0,0
+1307,Chinook,0,0
+1312,Chinook,0,0
+1328,Chinook,0,0
+1331,Chinook,0,0
+1344,Chinook,0,0
+1349,Chinook,0,0
+1360,Chinook,0,0
+1365,Chinook,0,0
+1381,Chinook,0,0
+1392,Chinook,0,0
+1397,Chinook,0,0
+1406,Chinook,0,0
+1407,Chinook,2015,0
+1408,Chinook,0,2005
+1416,Chinook,0,2005
+1432,Chinook,0,0
+1435,Chinook,0,2005
+1440,Chinook,0,2005
+1448,Chinook,0,2005
+1464,Chinook,0,2005
+1469,Chinook,0,2005
+1480,Chinook,2015,0
+1484,Chinook,2015,0
+1486,Chinook,2015,0
+1496,Chinook,0,0
+1508,Chinook,0,0
+1508|Elochoman River Fall (Tule) Chinook,Chinook,0,0
+1508|Skamokawa Creek Fall (Tule) Chinook,Chinook,0,0
+1525,Chinook,0,0
+1525|Abernathy Creek Fall (Tule) Chinook,Chinook,0,0
+1525|Germany Creek Fall (Tule) Chinook,Chinook,0,0
+1525|Mill Creek Fall (Tule) Chinook,Chinook,0,0
+1557,Chinook,0,0
+1558,Chinook,0,0
+1558|Tilton River Fall (Tule) Chinook,Chinook,0,0
+1558|Upper Cowlitz and Cispus Rivers Fall (Tule) Chinook,Chinook,0,0
+1560,Chinook,0,0
+1577,Chinook,0,0
+1577|Green River (NF Toutle) Fall (Tule) Chinook,Chinook,0,0
+1577|South Fork Toutle River Fall (Tule) Chinook,Chinook,0,0
+1592,Chinook,0,2019
+1595,Chinook,0,0
+1600,Chinook,0,2019
+1610,Chinook,0,2019
+1610|Cedar Creek (NF Lewis) Fall (Tule) Chinook,Chinook,0,2019
+1610|East Fork Lewis River Fall (Tule) Chinook,Chinook,0,2019
+1610|North Fork Lewis River Fall (Tule) Chinook,Chinook,0,2019
+1620,Chinook,0,2019
+1624,Chinook,0,0
+1628,Chinook,0,0
+1628|Hamilton Creek Late Fall (Bright) Chinook,Chinook,0,0
+1628|Ives Area Late Fall (Bright) Chinook,Chinook,0,0
+1634,Chinook,0,2009
+1634|Little White Salmon River (Drano) Fall (Tule) Chinook,Chinook,0,2010
+1634|Wind River Fall (Tule) Chinook,Chinook,0,2010
+1656,Chinook,0,2009
+1658,Chinook,0,2015
+1664,Chinook,0,2010
+1672,Chinook,0,0
+1680,Chinook,0,0
+1688,Chinook,0,0
+1696,Chinook,0,0
+1704,Chinook,0,0
+1712,Chinook,0,0
+1728,Chinook,2013,2000
+1747,Chinook,2013,2000
+1752,Chinook,2014,2005
+1760,Chinook,2014,2005
+1768,Chinook,0,0
+1770,Chinook,0,0
+1808,Chinook,0,0
+1816,Chinook,0,0
+1824,Chinook,2006,2006
+1832,Chinook,2000,2005
+1864,Chinook,0,0
+2034,Chum,2005,2007
+2044,Chum,2008,2009
+2055,Chum,0,0
+2088,Chum,2005,2005
+2110,Chum,2022,2020
+2132,Chum,2022,2020
+2165,Chum,0,0
+2176,Chum,0,0
+2181,Chum,0,0
+2185,Chum,2005,2005
+2187,Chum,0,0
+2189,Chum,2010,2016
+2193,Chum,2003,2003
+2195,Chum,2000,2001
+2203,Chum,2000,2001
+2215,Chum,2000,2001
+2219,Chum,2001,2001
+2223,Chum,2000,2001
+2227,Chum,1999,1999
+2229,Chum,1999,1999
+2235,Chum,1998,1995
+2239,Chum,1998,1995
+2243,Chum,1998,1995
+2247,Chum,1998,1995
+2251,Chum,1998,1995
+2309,Chum,1998,1995
+2319,Chum,1998,1995
+2357,Chum,1998,1995
+2399,Chum,2016,0
+2423,Chum,2016,0
+2440,Chum,2016,0
+2451,Chum,2016,0
+2484,Chum,2016,0
+2495,Chum,2003,2004
+2539,Chum,2013,2012
+2572,Chum,2005,0
+2649,Chum,0,0
+2672,Chum,2005,2005
+2748,Chum,2017,0
+2748|Crazy Johnson Creek Fall Chum,Chum,2017,0
+2748|Grays River Mainstem Fall Chum,Chum,2017,0
+2748|Grays River Tributaries Fall Chum,Chum,2017,0
+2748|West Fork Grays River Fall Chum,Chum,2017,0
+2749,Chum,2017,0
+2749|Elochoman River Fall Chum,Chum,2017,0
+2749|Skamokawa Creek Fall Chum,Chum,2017,0
+2752|Lower Cowlitz Fall Chum,Chum,2013,0
+2752|Toutle Fall Chum,Chum,2020,0
+2753,Chum,2014,2014
+2755,Chum,2012,2012
+2755|Cedar Creek Fall Chum,Chum,2018,2018
+2755|East Fork Lewis River Fall Chum,Chum,2012,2012
+2755|North Fork Lewis River Fall Chum,Chum,2012,2012
+2756,Chum,0,0
+2756|I-205 Area (Columbia) Fall Chum,Chum,0,0
+2756|Washougal River Fall Chum,Chum,0,0
+2765,Chum,0,0
+2765|Duncan Creek Fall Chum,Chum,0,0
+2765|Duncan Springs Fall Chum,Chum,0,0
+2765|Hamilton Creek Fall Chum,Chum,0,0
+2765|Hamilton Springs Fall Chum,Chum,0,0
+2765|Hardy Creek Fall Chum,Chum,0,0
+2765|Horsetail Area Fall Chum,Chum,0,0
+2765|Ives Area Fall Chum,Chum,0,0
+2765|Lawton Creek Fall Chum,Chum,0,0
+2765|Multnomah Area Fall Chum,Chum,0,0
+2765|St. Cloud Area Fall Chum,Chum,0,0
+2771,Chum,2012,0
+3020,Coho,2005,2005
+3030,Coho,0,0
+3031,Coho,2019,2010
+3031|Cedar Creek (NF Lewis) Coho,Coho,2019,2010
+3031|North Fork Lewis River Mainstem Coho,Coho,2019,2012
+3031|North Fork Lewis River Other Tributaries Coho,Coho,2019,2010
+3031|Upper North Fork Lewis Mainstem and Tributaries Coho,Coho,2019,2012
+3040,Coho,2013,0
+3060,Coho,2002,2005
+3080,Coho,2011,2022
+3100,Coho,2011,0
+3170,Coho,2006,0
+3180,Coho,2010,2016
+3190,Coho,2001,0
+3199,Coho,2002,2002
+3203,Coho,2007,2007
+3207,Coho,1999,1999
+3260,Coho,2001,2003
+3270,Coho,2001,2003
+3273,Coho,2001,2003
+3277,Coho,2001,2003
+3290,Coho,2005,2012
+3310,Coho,2005,2017
+3320,Coho,2005,2017
+3330,Coho,2005,2017
+3340,Coho,2005,2017
+3350,Coho,2005,2017
+3360,Coho,2005,2017
+3400,Coho,2010,2004
+3405,Coho,2010,2004
+3410,Coho,2010,2004
+3420,Coho,2010,2004
+3430,Coho,2010,2004
+3450,Coho,2011,2004
+3470,Coho,0,0
+3480,Coho,0,0
+3490,Coho,0,0
+3510,Coho,0,0
+3520,Coho,0,0
+3550,Coho,2005,2005
+3560,Coho,2005,2005
+3580,Coho,2005,2005
+3590,Coho,2005,2005
+3600,Coho,2005,2005
+3605,Coho,2007,2007
+3610,Coho,2005,2005
+3621,Coho,0,2008
+3622,Coho,0,2008
+3623,Coho,0,2008
+3624,Coho,0,2008
+3625,Coho,0,2008
+3626,Coho,2005,2005
+3630,Coho,0,0
+3645,Coho,0,0
+3666,Coho,0,0
+3666|Abernathy Creek Coho,Coho,0,0
+3666|Germany Creek Coho,Coho,0,0
+3666|Mill Creek Coho,Coho,0,0
+3692,Coho,0,2015
+3692|Lower Cowlitz River Tributaries Coho,Coho,0,2015
+3694,Coho,2022,2015
+3696,Coho,0,2015
+3700,Coho,0,2015
+3720,Coho,0,2015
+3740,Coho,2019,2010
+3760,Coho,2019,2010
+3770,Coho,0,0
+3780,Coho,0,0
+3790,Coho,0,0
+3793,Coho,0,2015
+3793|Green River (NF Toutle) Coho,Coho,0,2015
+3793|North Fork Toutle River Coho,Coho,0,2015
+3800,Coho,2004,2006
+3805,Coho,2011,2000
+4140,Pink,2005,0
+4195,Pink,0,0
+4300,Pink,0,2005
+4455,Pink,0,0
+4465,Pink,0,0
+4520,Pink,0,0
+4585,Pink,2011,2017
+4650,Pink,0,0
+4715,Pink,0,0
+4780,Pink,0,0
+4785,Pink,0,2013
+4789,Pink,0,2013
+4975,Pink,0,0
+5100,Sockeye,0,0
+5200,Sockeye,2003,0
+5400,Sockeye,2003,0
+5500,Sockeye,0,0
+5700,Sockeye,0,0
+5800,Sockeye,0,0
+5900,Sockeye,0,0
+6015,Steelhead,2010,2010
+6042,Steelhead,2014,0
+6049,Steelhead,2017,0
+6091,Steelhead,2002,2014
+6117,Steelhead,2013,2022
+6121,Steelhead,2013,2022
+6140,Steelhead,2013,2022
+6147,Steelhead,2013,2022
+6158,Steelhead,1999,0
+6175,Steelhead,2015,0
+6183,Steelhead,2012,0
+6189,Steelhead,2012,0
+6203,Steelhead,0,0
+6223,Steelhead,1995,1995
+6245,Steelhead,0,0
+6301,Steelhead,2013,2013
+6308,Steelhead,2015,2015
+6322,Steelhead,0,0
+6329,Steelhead,2006,0
+6343,Steelhead,2006,0
+6350,Steelhead,2006,0
+6357,Steelhead,2006,0
+6384,Steelhead,2017,2006
+6387,Steelhead,2017,2006
+6399,Steelhead,2017,2006
+6434,Steelhead,2017,2006
+6448,Steelhead,2017,2007
+6462,Steelhead,2017,2006
+6483,Steelhead,0,0
+6497,Steelhead,0,0
+6518,Steelhead,0,0
+6525,Steelhead,0,0
+6532,Steelhead,0,0
+6553,Steelhead,2005,2005
+6560,Steelhead,2005,2005
+6574,Steelhead,2008,2005
+6581,Steelhead,2005,2005
+6588,Steelhead,2005,2005
+6595,Steelhead,2005,2005
+6609,Steelhead,2010,2022
+6616,Steelhead,2014,2011
+6623,Steelhead,2014,2011
+6630,Steelhead,2014,2011
+6637,Steelhead,2014,2011
+6644,Steelhead,2014,2011
+6658,Steelhead,0,0
+6658|Grays River Winter Steelhead,Steelhead,0,0
+6668,Steelhead,0,0
+6668|Elochoman River Winter Steelhead,Steelhead,0,0
+6668|Skamokawa Creek Winter Steelhead,Steelhead,0,0
+6682,Steelhead,0,0
+6682|Abernathy Creek Winter Steelhead,Steelhead,0,0
+6682|Germany Creek Winter Steelhead,Steelhead,0,0
+6682|Mill Creek Winter Steelhead,Steelhead,0,0
+6701,Steelhead,2013,0
+6702,Steelhead,2009,0
+6704,Steelhead,2009,0
+6707,Steelhead,2009,0
+6714,Steelhead,2009,0
+6714|Green River (NF Toutle) Winter Steelhead,Steelhead,2009,0
+6714|North Fork Toutle River Winter Steelhead,Steelhead,2009,0
+6721,Steelhead,2009,0
+6735,Steelhead,0,2001
+6742,Steelhead,0,2001
+6763,Steelhead,0,2001
+6770,Steelhead,0,2007
+6784,Steelhead,0,0
+6791,Steelhead,0,0
+6805,Steelhead,0,2009
+6830,Steelhead,2013,2006
+6830|Klickitat Summer Steelhead,Steelhead,2013,2007
+6830|Klickitat Winter Steelhead,Steelhead,2013,2007
+6854,Steelhead,2006,2006
+6861,Steelhead,2005,2001
+6868,Steelhead,0,0
+6875,Steelhead,0,0
+6884,Steelhead,0,0
+6888,Steelhead,0,2000
+6890,Steelhead,0,2000
+6892,Steelhead,2005,2005
+6894,Steelhead,2011,2000
+6896,Steelhead,0,0
+6903,Steelhead,0,0
+6912,Steelhead,2009,2009
+6920,Steelhead,0,0

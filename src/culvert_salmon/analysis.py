@@ -312,7 +312,9 @@ def run_main() -> None:
 
     main = pd.DataFrame(rows)
     main["dose_threshold"] = meta["dose_threshold"]
+    main["dose"] = meta.get("dose", "v2")
     main.to_csv(config.TABLES / "main_estimates.csv", index=False)
+    dose_comparison(main)
     pd.DataFrame(events).to_csv(config.TABLES / "event_study.csv", index=False)
     pd.concat(leads).to_csv(config.TABLES / "pretrend_leads.csv", index=False)
 
@@ -327,6 +329,30 @@ def run_main() -> None:
 
     selection_diagnostics(panel)
     plot_event_study(pd.DataFrame(events), pd.concat(leads))
+
+
+def dose_comparison(main: pd.DataFrame) -> None:
+    """Main estimates under the network dose (v3) beside the frozen v2 results (same code, same
+    snapshot, summed-gain dose), so what changed with the dose is one table."""
+    v2_path = config.TABLES / "v2" / "main_estimates.csv"
+    if not v2_path.exists():
+        return
+    keep = [
+        "spec",
+        "dose",
+        "dose_threshold",
+        "n_treated_stocks",
+        "att_all",
+        "att_all_lo",
+        "att_all_hi",
+        "att_gen",
+        "att_gen_lo",
+        "att_gen_hi",
+        "att_gen_mde_pct",
+        "pretrend_p",
+    ]
+    v2 = pd.read_csv(v2_path).assign(dose="v2 (summed WDFW gain)")
+    pd.concat([main[keep], v2[keep]]).to_csv(config.TABLES / "dose_comparison.csv", index=False)
 
 
 def selection_diagnostics(panel: pd.DataFrame) -> None:

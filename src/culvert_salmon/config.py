@@ -22,6 +22,11 @@ FISH_PASSAGE_URL = (
 )
 # WDFW Statewide Integrated Fish Distribution: stream segments by species, tagged with WRIA.
 SWIFD_URL = "https://geodataservices.wdfw.wa.gov/arcgis/rest/services/MapServices/SWIFD/MapServer/0"
+# WDFW whole-stream routes (LLID), coincident with NHD 1:24k flowlines, each naming the stream it
+# flows into (TribTo). SWIFD is built on these IDs. Source of the river network (D21).
+LLID_ROUTES_URL = (
+    "https://services.arcgis.com/rcya3vExsaVBGUDp/ArcGIS/rest/services/LLID_Routes/FeatureServer/0"
+)
 # Governor's Salmon Recovery Office regions, as served by WDFW.
 RECOVERY_REGIONS_URL = (
     "https://geodataservices.wdfw.wa.gov/arcgis/rest/services/ApplicationServices/SalmonRecovery/MapServer/0"

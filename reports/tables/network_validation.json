@@ -1,0 +1,155 @@
+{
+ "routes": {
+  "n": 199945,
+  "oriented_by": {
+   "M": 199944,
+   "mouth": 1
+  },
+  "start_nearer_llid_mouth_than_end": 0.98,
+  "start_to_mouth_m": {
+   "p50": 95.0,
+   "p90": 152.2,
+   "p99": 1414.99,
+   "n": 199945
+  },
+  "with_parent_route": 195798,
+  "parent_cycles_cut": 22,
+  "junction_dist_m": {
+   "p50": 0.0,
+   "p90": 1.09,
+   "p99": 2.02,
+   "n": 195798
+  },
+  "junction_within_1m": 0.8674,
+  "start_within_5m_of_parent": 0.9997,
+  "no_parent_route_tribto": {
+   "marine": 2397,
+   "0": 1708,
+   "none": 22
+  }
+ },
+ "habitat": {
+  "swifd_segments": 51906,
+  "placed_segments": 51906,
+  "placed_km_share": 1.0,
+  "segment_offset_from_route_m": {
+   "p50": 18.78,
+   "p90": 153.3,
+   "p99": 978.08,
+   "n": 51906
+  },
+  "pieces": 81709
+ },
+ "placement": {
+  "tolerance_m": 30.0,
+  "tolerance_rule_m": 30.0,
+  "by_status": {
+   "corrected": {
+    "n": 3231,
+    "placed": 2597,
+    "share": 0.804
+   },
+   "open": {
+    "n": 22784,
+    "placed": 14618,
+    "share": 0.642
+   },
+   "unknown": {
+    "n": 15696,
+    "placed": 7162,
+    "share": 0.456
+   }
+  },
+  "name_match_share_of_placed": 0.24,
+  "plug_in_passability": {
+   "culvert": 0.25,
+   "dam": 0.196,
+   "other": 0.3
+  }
+ },
+ "gain_reproduction": {
+  "n_sites_with_recorded_gain": 896,
+  "spearman": 0.375,
+  "share_network_zero": 0.356,
+  "median_ratio_network_over_wdfw_where_positive": 0.674,
+  "median_wdfw_km": 3.24,
+  "median_network_km": 1.024,
+  "corrected_placed_with_no_anadromous_habitat_upstream": 0.428
+ },
+ "bounds": {
+  "network": {
+   "max_dose_share": 0.687,
+   "stocks_over_100pct": 0
+  },
+  "v2": {
+   "max_dose_share": 2.292,
+   "stocks_over_100pct": 15
+  }
+ },
+ "stranding": {
+  "corrected_placed_with_habitat_upstream": 1485,
+  "path_fully_open": 0.486,
+  "path_partly_open": 0.241,
+  "path_blocked": 0.273,
+  "median_path_passability": 0.67
+ },
+ "elwha_wria18_accessible_km": {
+  "Chinook": {
+   "2010": 146.6,
+   "2011": 146.6,
+   "2012": 196.5,
+   "2013": 196.9,
+   "2014": 256.6,
+   "2015": 256.6
+  },
+  "Chum": {
+   "2010": 108.8,
+   "2011": 108.8,
+   "2012": 134.3,
+   "2013": 134.6,
+   "2014": 165.3,
+   "2015": 165.3
+  },
+  "Coho": {
+   "2010": 183.7,
+   "2011": 183.7,
+   "2012": 209.2,
+   "2013": 209.9,
+   "2014": 240.5,
+   "2015": 240.6
+  },
+  "Pink": {
+   "2010": 133.3,
+   "2011": 133.3,
+   "2012": 158.8,
+   "2013": 158.8,
+   "2014": 189.4,
+   "2015": 189.5
+  },
+  "Sockeye": {
+   "2010": 41.7,
+   "2011": 41.7,
+   "2012": 52.2,
+   "2013": 52.2,
+   "2014": 55.1,
+   "2015": 55.1
+  },
+  "Steelhead": {
+   "2010": 266.7,
+   "2011": 266.7,
+   "2012": 318.3,
+   "2013": 319.3,
+   "2014": 382.7,
+   "2015": 382.8
+  }
+ },
+ "onset": {
+  "treated_v2": 170,
+  "treated_network": 165,
+  "treated_both": 118,
+  "only_v2": 52,
+  "only_network": 47,
+  "median_shift_years_network_minus_v2": 0.0,
+  "share_later_under_network": 0.271
+ }
+}

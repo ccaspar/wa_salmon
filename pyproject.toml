@@ -1,7 +1,7 @@
 [project]
 name = "culvert-salmon"
 version = "0.1.0"
-description = "Did fixing fish-passage barriers bring salmon back? A staggered difference-in-differences study of Washington culvert corrections."
+description = "Did fixing fish-passage barriers bring salmon back? A triple-difference study of Washington culvert corrections, with habitat measured along the river network."
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
@@ -22,7 +22,6 @@ dependencies = [
 dev = [
     "pytest>=8",
     "ruff>=0.6",
-    "responses>=0.25",
     "nbformat>=5.11.1",
     "nbclient>=0.11.0",
     "ipykernel>=7.4.0",

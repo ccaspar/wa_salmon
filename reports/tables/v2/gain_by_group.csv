@@ -1,0 +1,20 @@
+variable,level,n,median_km,kruskal_p
+OwnerTypeLabel,City,47,3.24,0.00923369719944278
+OwnerTypeLabel,County,176,2.561,0.00923369719944278
+OwnerTypeLabel,Drainage District,2,7.6675,0.00923369719944278
+OwnerTypeLabel,Federal,27,8.253,0.00923369719944278
+OwnerTypeLabel,Other,2,4.6035,0.00923369719944278
+OwnerTypeLabel,Port,1,4.597,0.00923369719944278
+OwnerTypeLabel,Private,372,2.883,0.00923369719944278
+OwnerTypeLabel,State,470,2.418,0.00923369719944278
+OwnerTypeLabel,Tribal,1,0.62,0.00923369719944278
+OwnerTypeLabel,Unknown,1,1.073,0.00923369719944278
+BarrierCorrectionTypeLabel,Culvert removed crossing abandoned,115,1.737,2.041026820068208e-08
+BarrierCorrectionTypeLabel,Culvert replaced with bridge,246,4.286,2.041026820068208e-08
+BarrierCorrectionTypeLabel,Culvert replaced with culvert,515,2.408,2.041026820068208e-08
+BarrierCorrectionTypeLabel,Culvert retrofitted with fishway,102,2.3015,2.041026820068208e-08
+BarrierCorrectionTypeLabel,Dam removal,46,3.1304999999999996,2.041026820068208e-08
+BarrierCorrectionTypeLabel,Dam retrofitted with fishway,7,3.44,2.041026820068208e-08
+BarrierCorrectionTypeLabel,Fishway rebuild,19,4.989,2.041026820068208e-08
+BarrierCorrectionTypeLabel,Other,47,5.161,2.041026820068208e-08
+BarrierCorrectionTypeLabel,Tidegate removed,2,0.5075000000000001,2.041026820068208e-08

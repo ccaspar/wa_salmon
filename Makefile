@@ -1,10 +1,13 @@
-.PHONY: setup data manual build estimate robustness eda all test lint
+.PHONY: setup data routes manual build estimate robustness eda all test lint
 
 setup:       ## install the environment (Python 3.12 via uv)
 	uv sync --python 3.12
 
 data:        ## take a new dated snapshot of every raw source (data/raw/<stamp>/)
 	uv run culvert-salmon ingest
+
+routes:      ## add WDFW's LLID route layer (~63 MB parquet) to the current snapshot (D21)
+	uv run culvert-salmon ingest-routes
 
 MANUAL_URL = https://wdfw.wa.gov/sites/default/files/publications/02061/Fish%20Passage%20Inventory%2C%20Assessment%2C%20and%20Prioritization%20Manual.pdf
 MANUAL = data/reference/wdfw_manual/fish_passage_manual.pdf
